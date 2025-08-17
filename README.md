@@ -1,1 +1,1 @@
-# odin-recipes
+A recipe site that contains some lists, pictures and different web pages # odin-recipes
